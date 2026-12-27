@@ -1,0 +1,20 @@
+/* Navigation is deliberately isolated from interactive case controls. */
+.portfolio-nav {background:#0b1c35;display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;padding:10px 14px;font:600 14px/1.4 "Segoe UI",Arial,sans-serif;margin:0}
+.portfolio-nav a {display:block;color:white;padding:9px 12px;text-decoration:none;border-radius:6px}
+.portfolio-nav a:hover {background:#345983}
+.portfolio-nav a[aria-current] {background:#ffb84c;color:#102644}
+.portfolio-nav a:focus-visible,.portfolio-actions a:focus-visible,.casecard a:focus-visible {outline:3px solid #ffb84c;outline-offset:3px}
+.portfolio-summary {max-width:940px;margin:16px auto;padding:18px 22px;border-left:5px solid #ffb84c;background:#fff;color:#102644;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+.portfolio-summary p{margin:8px 0}
+.portfolio-summary .tag{letter-spacing:.08em;font-size:12px;font-weight:700;text-transform:uppercase;color:#31567d}
+.portfolio-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0 0}
+.portfolio-actions a{display:inline-block;border:1px solid #31567d;border-radius:5px;padding:8px 13px;color:#102644;text-decoration:none;font-weight:600}
+.portfolio-actions a.primary{color:#102644;border-color:#ffb84c;background:#ffb84c}
+.portfolio-actions a:hover{text-decoration:underline}
+.portfolio-after{max-width:940px;margin:16px auto;padding:16px 22px;background:#fff}
+@media(max-width:700px){.portfolio-nav{padding:7px;justify-content:flex-start;gap:3px}.portfolio-nav a{padding:7px 8px;font-size:13px}.portfolio-summary,.portfolio-after{margin:10px;padding:14px}.portfolio-actions a{font-size:14px}}
+@media print{.portfolio-nav,.portfolio-summary,.portfolio-after{display:none!important}}
+.portfolio-scrollhint{display:none}
+.scroll:focus-visible {outline:2px solid #31567d;outline-offset:2px}
+@media(max-width:700px){.portfolio-scrollhint{display:block;color:#31567d;font:600 12px/1.35 "Segoe UI",Arial,sans-serif;margin:6px 0 4px}}
+@media print{.portfolio-scrollhint{display:none!important}}
